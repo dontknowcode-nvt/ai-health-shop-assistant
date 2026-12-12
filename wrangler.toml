@@ -1,0 +1,53 @@
+# Cấu hình Cloudflare Worker cho bản demo.
+# Bí mật (ANTHROPIC_API_KEY, ADMIN_PASSWORD, SESSION_SECRET, IP_SALT) KHÔNG để ở đây:
+# trên máy đọc từ .dev.vars, trên Cloudflare đặt bằng `wrangler secret put`.
+
+name = "ai-health-shop-assistant"
+main = "src/worker/index.ts"
+compatibility_date = "2026-11-01"
+
+# Cho phép truy cập qua địa chỉ workers.dev của tài khoản.
+workers_dev = true
+preview_urls = false
+
+# File tĩnh phục vụ từ src/public; mọi đường dẫn /api/* luôn do Worker xử lý.
+[assets]
+directory = "./src/public"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-health-shop-assistant-db"
+database_id = "" # Điền mã database của bạn.
+migrations_dir = "src/worker/db/migrations"
+
+# Mã phiên bản mỗi lần deploy: khóa lưu tạm số liệu dashboard mô phỏng.
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+# Cấu hình chung
+[vars]
+MODEL = "claude-haiku-5-5"
+MAX_CHARS = 500
+RATE_PER_MIN = 10
+MAX_PER_SESSION = 30
+MAX_PER_IP_DAY = 100
+SESSION_IDLE_MIN = 30
+HISTORY_MESSAGES = 10
+USD_VND = 26000
+BUSINESS_HOURS = "08:00-17:00, T2-T6, Asia/Ho_Chi_Minh"
+ADMIN_SESSION_HOURS = 12
+LOGIN_MAX_FAILS = 5
+LOGIN_LOCK_MIN = 15
+# Trần cứng toàn hệ thống mỗi ngày (giờ Việt Nam) và thời hạn lưu dữ liệu.
+# Quá trần: khung chat báo "demo tạm nghỉ", không gọi Claude, không ghi thêm vào database.
+MAX_SESSIONS_DAY = 300
+MAX_MESSAGES_DAY = 1000
+MAX_EVENTS_DAY = 3000
+MAX_SESSIONS_PER_IP_DAY = 100
+MAX_EVENTS_PER_SESSION = 100
+RETENTION_DAYS = 90
+
+# Dọn dữ liệu thật cũ mỗi đêm lúc 20:00 UTC = 03:00 giờ Việt Nam (src/worker/retention.ts).
+[triggers]
+crons = ["0 20 * * *"]

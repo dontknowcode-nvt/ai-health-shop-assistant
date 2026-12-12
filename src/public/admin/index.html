@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Quản trị – Trợ lý tư vấn</title>
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <!-- Màn hình đăng nhập: một ô mật khẩu (docs/04-basic-design.md mục 3.1) -->
+  <section id="login" class="login" hidden>
+    <form id="login-form" class="login-box">
+      <h1>Trang quản trị</h1>
+      <p class="muted">Trợ lý tư vấn sản phẩm cho cửa hàng. Đăng nhập để quản lý cấu hình và xem số liệu.</p>
+      <label for="login-password">Mật khẩu</label>
+      <input id="login-password" type="password" autocomplete="current-password" required>
+      <p id="login-error" class="error" role="alert"></p>
+      <button type="submit" class="btn primary">Đăng nhập</button>
+      <p class="muted small">Đăng nhập được giữ trong 12 giờ.</p>
+    </form>
+  </section>
+
+  <!-- Khung chính: menu trái + nội dung -->
+  <div id="app" class="app" hidden>
+    <nav class="sidebar" aria-label="Menu quản trị">
+      <div class="brand">
+        <strong>Trợ lý tư vấn</strong>
+      </div>
+      <a href="#overview" data-nav="overview">Tổng quan</a>
+      <a href="#conversations" data-nav="conversations">Hội thoại</a>
+      <a href="#knowledge" data-nav="knowledge">Kho kiến thức</a>
+      <a href="#settings" data-nav="settings">Cài đặt</a>
+      <hr>
+      <a href="/about">Về dự án</a>
+      <a href="/">Mở trang chat</a>
+      <button id="logout" type="button" class="btn link">Đăng xuất</button>
+    </nav>
+
+    <main class="content">
+      <!-- Thanh công cụ dùng chung cho Tổng quan và Hội thoại -->
+      <div id="toolbar" class="toolbar" hidden>
+        <span id="bot-status" class="pill"></span>
+        <div class="seg" role="group" aria-label="Loại dữ liệu">
+          <button type="button" data-mode="sim">Mô phỏng</button>
+          <button type="button" data-mode="real">Dữ liệu thật</button>
+        </div>
+        <div class="seg" role="group" aria-label="Khoảng thời gian">
+          <button type="button" data-range="7">7 ngày</button>
+          <button type="button" data-range="30">30 ngày</button>
+          <button type="button" data-range="custom">Tùy chọn</button>
+        </div>
+        <form id="custom-range" class="custom-range" hidden>
+          <label>Từ <input type="date" id="range-from" required></label>
+          <label>Đến <input type="date" id="range-to" required></label>
+          <button type="submit" class="btn">Áp dụng</button>
+        </form>
+        <span id="range-label" class="muted small"></span>
+      </div>
+      <div id="sim-banner" class="banner" hidden>Dữ liệu mô phỏng, chỉ để minh họa cách đo lường.</div>
+
+      <div id="view" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <script src="/vendor/chart-4.6.1.umd.min.js"></script>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

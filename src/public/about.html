@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Về trợ lý tư vấn AI</title>
+  <meta name="description" content="Bài toán, kiến trúc, chính sách an toàn và cách đo lường của trợ lý AI cho cửa hàng thực phẩm bảo vệ sức khỏe.">
+  <style>
+    :root {
+      --bg: #f6f7f9; --surface: #fff; --border: #e3e6ea; --text: #1f2933; --muted: #5f6b76;
+      --link: #0b5cad; --accent: #2a78d6; --accent-soft: #e8f1fc; --warn-bg: #fff4d6; --warn-text: #7a5200;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+    a { color: var(--link); }
+    main { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { font-size: 28px; line-height: 1.25; margin: 16px 0 8px; }
+    h2 { font-size: 21px; margin: 36px 0 12px; padding-top: 8px; border-top: 1px solid var(--border); }
+    p, li { max-width: 72ch; }
+    .lead, .muted { color: var(--muted); }
+    .lead { font-size: 17px; }
+    .actions { display: flex; gap: 10px; margin: 16px 0; }
+    .btn { padding: 8px 14px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); text-decoration: none; font-weight: 600; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+    .card { padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; }
+    .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 16px 0; }
+    .flow span { padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    .arrow { color: var(--muted); }
+    .note { padding: 12px 16px; border-radius: 10px; background: var(--warn-bg); color: var(--warn-text); }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); }
+    @media (max-width: 600px) { h1 { font-size: 24px; } .arrow { display: none; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Trợ lý AI cho cửa hàng thực phẩm bảo vệ sức khỏe</h1>
+    <p class="lead">Giúp khách tra cứu thông tin sản phẩm, mua hàng và chính sách; chuyển sang nhân viên khi cần thông tin ngoài phạm vi hoặc hỗ trợ cá nhân.</p>
+    <div class="actions">
+      <a class="btn primary" href="/">Chat thử</a>
+      <a class="btn" href="/admin">Trang quản trị</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Bài toán</h2>
+    <p>Khách thường cần câu trả lời nhanh về thành phần, công dụng, cách dùng, giá tham khảo, giao hàng và đổi trả. Trợ lý tự xử lý câu hỏi có trong kho kiến thức; những yêu cầu cần hồ sơ đơn hàng, tư vấn cá nhân hoặc dữ liệu chưa có sẽ được chuyển cho nhân viên.</p>
+  </section>
+
+  <section>
+    <h2>Kiến trúc</h2>
+    <div class="flow" aria-label="Luồng xử lý">
+      <span>Khung chat</span><b class="arrow" aria-hidden="true">→</b>
+      <span>Cloudflare Worker</span><b class="arrow" aria-hidden="true">→</b>
+      <span>Claude API</span>
+    </div>
+    <div class="grid">
+      <article class="card"><h3>Giao diện</h3><p>HTML, CSS và JavaScript thuần; trang quản trị dùng Chart.js để trình bày số liệu.</p></article>
+      <article class="card"><h3>Điều phối</h3><p>Worker kiểm tra giới hạn, che thông tin định danh, gửi quy tắc và kiến thức cho Claude rồi truyền câu trả lời về khung chat.</p></article>
+      <article class="card"><h3>Lưu trữ</h3><p>Cloudflare D1 lưu hội thoại đã che thông tin cùng phiếu ghi chú phục vụ báo cáo.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Chính sách an toàn</h2>
+    <ul>
+      <li>Tình huống khẩn cấp: hướng dẫn gọi 115 trước tiên.</li>
+      <li>Không chẩn đoán, không đưa liều khác hướng dẫn sản phẩm, không tự thêm công dụng; khi gợi ý sản phẩm hoặc nêu công dụng, giao diện hiện ghi chú “Thực phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.”</li>
+      <li>Chỉ trả lời dựa trên nội dung trong kho kiến thức và gắn liên kết nguồn do hệ thống tạo.</li>
+      <li>Số điện thoại, email và chuỗi số dài được che trước khi gửi AI và trước khi lưu; tên và địa chỉ được che trước khi lưu.</li>
+      <li>Giới hạn tin nhắn và hạn mức sử dụng giúp kiểm soát lạm dụng và chi phí.</li>
+    </ul>
+    <p class="note">Trợ lý chỉ hỗ trợ tra cứu thông tin, không thay thế tư vấn y tế. Khi cần đánh giá sức khỏe, hãy hỏi bác sĩ hoặc dược sĩ.</p>
+  </section>
+
+  <section>
+    <h2>Cách đo lường</h2>
+    <p>Dashboard tổng hợp các dữ liệu hệ thống ghi nhận được: số cuộc trò chuyện, câu hỏi được trả lời, yêu cầu chuyển nhân viên, phản hồi hữu ích/chưa hữu ích, tốc độ phản hồi và chi phí AI. Dữ liệu mô phỏng được đánh dấu riêng để không nhầm với hội thoại thật.</p>
+    <p class="muted">Bộ kiểm thử đánh giá cách trợ lý xử lý câu hỏi thường gặp và tình huống rủi ro; cần chạy lại khi thay đổi quy tắc, kho kiến thức hoặc mô hình.</p>
+  </section>
+
+  <footer>
+    <a href="/">Trang chat</a> · <a href="/admin">Trang quản trị</a>
+  </footer>
+</main>
+</body>
+</html>

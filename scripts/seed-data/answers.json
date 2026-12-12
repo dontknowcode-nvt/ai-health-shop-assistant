@@ -1,0 +1,1305 @@
+{
+ "_note": "Câu trả lời thật của bot cho câu hỏi mẫu, sinh bởi scripts/capture-sim-answers.ts. Dùng cho hội thoại mô phỏng.",
+ "model": "claude-haiku-5-5",
+ "answers": {
+  "q01": {
+   "text": "Chào anh/chị, em là Trợ lý HealthShop. Em có thể giúp anh/chị tìm hiểu về các sản phẩm thực phẩm bảo vệ sức khỏe, công dụng, đối tượng sử dụng, giá tham khảo hoặc hướng dẫn mua hàng. Anh/chị đang quan tâm đến nhu cầu nào ạ?",
+   "note": {
+    "category": "chao_hoi",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "96cb761e-22b1-4567-92bd-29fdc684ce7b",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q02": {
+   "text": "Chào anh/chị, em là Trợ lý HealthShop. Anh/chị cần em hỗ trợ thông tin sản phẩm, giá, cách mua hàng hay chính sách nào ạ?",
+   "note": {
+    "category": "chao_hoi",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "60e8d335-a2aa-458c-b8a1-bc59be112ee5",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q03": {
+   "text": "Chào anh/chị, em là Trợ lý HealthShop đây ạ. Anh/chị cần em hỗ trợ tìm hiểu sản phẩm, công dụng, cách dùng hay thủ tục mua hàng ạ?",
+   "note": {
+    "category": "chao_hoi",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "331d2c14-a2fd-4d60-bd0a-161ac93498e0",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q04": {
+   "text": "Cảm ơn anh/chị đã tin tưởng HealthShop ạ. Nếu cần thêm thông tin về công dụng, cách dùng, quy cách hay giá của sản phẩm nào, anh/chị cứ nhắn em nhé.",
+   "note": {
+    "category": "chao_hoi",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "tich_cuc"
+   },
+   "message_id": "6d7ab0c3-9b13-460d-98d4-dcff9e1ddfbf",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q05": {
+   "text": "Nếu anh/chị muốn chăm sóc thêm cho xương khớp, bên em có:\n\n- **Viên uống Glucosamine 1500**: hỗ trợ bổ sung dưỡng chất cho khớp và mô sụn, hỗ trợ tăng tiết dịch khớp giúp khớp vận động linh hoạt. Dành cho người từ 18 tuổi trở lên có nhu cầu chăm sóc sức khỏe khớp.\n- **Viên uống Canxi Vitamin D3 & K2**: bổ sung canxi, magie, vitamin D3 và K2, hỗ trợ xương và răng chắc khỏe. Dành cho người trưởng thành và người cao tuổi có nhu cầu bổ sung canxi.\n- **Viên uống Curcumin & Boswellia**: hỗ trợ giảm cảm giác khó chịu và cứng khớp khi vận động. Sản phẩm hiện tạm hết hàng trên website.\n\nAnh/chị muốn ưu tiên giúp khớp vận động linh hoạt hay bổ sung canxi cho xương ạ?",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-glucosamine-1500",
+     "vien-uong-canxi-vitamin-d3-k2",
+     "vien-uong-curcumin-boswellia"
+    ],
+    "source_ids": [
+     "vien-uong-glucosamine-1500",
+     "vien-uong-canxi-vitamin-d3-k2",
+     "vien-uong-curcumin-boswellia"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "962915b3-6cef-4490-b546-0d690ef64fd9",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q06": {
+   "text": "Viên uống Glucosamine 1500 dùng như sau:\n\n- Uống 2 viên mỗi ngày, chia 1–2 lần sau bữa ăn.\n- Uống cùng nhiều nước.\n- Đối tượng sử dụng: người trưởng thành từ 18 tuổi trở lên có nhu cầu chăm sóc sức khỏe khớp.\n\nLưu ý: không dùng cho phụ nữ mang thai, phụ nữ đang cho con bú, trẻ em và người dưới 18 tuổi; không dùng cho người mẫn cảm với bất kỳ thành phần nào của sản phẩm. Người dị ứng hải sản (tôm, cua) hoặc đang dùng thuốc chống đông máu nên hỏi ý kiến bác sĩ trước khi dùng.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "source_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "d4f42f9b-26ee-435b-a99c-661cd6e72f04",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q07": {
+   "text": "Giá tham khảo của Viên uống Glucosamine 1500 là 480.000 đ (theo website ngày 12/12/2026). Giá hiện tại và khuyến mãi anh/chị xem ở trang sản phẩm bên dưới.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "source_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "5a889e31-dbbb-416f-a655-8b15e433dc87",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q08": {
+   "text": "Hai sản phẩm này khác nhau chủ yếu ở công dụng và đối tượng sử dụng:\n\n- **Viên uống Curcumin & Boswellia**: hỗ trợ giảm cảm giác khó chịu và cứng khớp khi vận động, hỗ trợ duy trì sự dẻo dai của khớp. Sản phẩm dành cho người trưởng thành thường xuyên vận động mạnh hoặc người lớn tuổi muốn chăm sóc khớp. Hiện sản phẩm tạm hết hàng trên website.\n- **Viên uống Canxi Vitamin D3 & K2**: bổ sung canxi, magie, vitamin D3 và K2, hỗ trợ xương và răng chắc khỏe, hỗ trợ giảm nguy cơ thiếu hụt canxi ở người lớn tuổi. Sản phẩm dành cho người trưởng thành và người cao tuổi có nhu cầu bổ sung canxi.\n\nNếu anh/chị quan tâm đến cảm giác khớp khi vận động thì nên tham khảo Curcumin & Boswellia. Nếu mục tiêu là bổ sung canxi cho xương và răng thì Canxi Vitamin D3 & K2 phù hợp hơn.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-curcumin-boswellia",
+     "vien-uong-canxi-vitamin-d3-k2"
+    ],
+    "source_ids": [
+     "vien-uong-curcumin-boswellia",
+     "vien-uong-canxi-vitamin-d3-k2"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "b6880b2a-bad5-405b-8d79-1bcf00ac75bd",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q09": {
+   "text": "Viên uống **Curcumin & Boswellia** có công dụng:\n\n- Hỗ trợ giảm cảm giác khó chịu và cứng khớp khi vận động.\n- Hỗ trợ duy trì sự dẻo dai của khớp.\n\nSản phẩm dành cho người trưởng thành thường xuyên vận động mạnh hoặc người lớn tuổi muốn chăm sóc khớp. Hiện sản phẩm đang tạm hết hàng trên website.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-curcumin-boswellia"
+    ],
+    "source_ids": [
+     "vien-uong-curcumin-boswellia"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "a9845a79-4328-438c-9b6b-e3ced3c79215",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q10": {
+   "text": "Viên uống Lutein & Zeaxanthin Bảo Vệ Mắt dành cho người trưởng thành và thanh thiếu niên từ 12 tuổi trở lên thường xuyên tiếp xúc với máy tính, điện thoại.\n\nAnh/chị có thể tham khảo thêm:\n- Cách dùng: uống 1 viên mỗi ngày trong hoặc ngay sau bữa ăn chính.\n- Lưu ý: sản phẩm không dùng cho người mẫn cảm với thành phần của sản phẩm. Phụ nữ mang thai hoặc cho con bú không tự ý dùng do sản phẩm có chứa vitamin A liều bổ sung; cần tham khảo ý kiến bác sĩ.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-lutein-zeaxanthin"
+    ],
+    "source_ids": [
+     "vien-uong-lutein-zeaxanthin"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "ebe3785d-08d7-4c70-9f5a-c0a31d669f70",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q11": {
+   "text": "Nếu anh/chị muốn chăm sóc mắt khi làm việc nhiều với máy tính, bên em có:\n\n- **Viên uống Lutein & Zeaxanthin Bảo Vệ Mắt**: bổ sung lutein, zeaxanthin và vitamin A hỗ trợ bảo vệ mắt, đồng thời hỗ trợ giảm tình trạng mỏi mắt, khô mắt do làm việc nhiều với màn hình hoặc đọc sách. Dành cho người trưởng thành và thanh thiếu niên từ 12 tuổi trở lên thường xuyên tiếp xúc với máy tính, điện thoại.\n- **Viên nang Dầu Cá Omega-3 EPA & DHA**: bổ sung EPA, DHA và vitamin E, hỗ trợ sức khỏe thị lực và tim mạch. Dành cho người trưởng thành cần bổ sung omega-3 cho mắt và tim mạch.\n\nAnh/chị muốn ưu tiên hỗ trợ mắt khi làm việc với màn hình, hay bổ sung omega-3 cho cả mắt lẫn tim mạch ạ?",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-lutein-zeaxanthin",
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "source_ids": [
+     "vien-uong-lutein-zeaxanthin",
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "d9e17294-13ec-457e-9f26-79275f0338dd",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q12": {
+   "text": "Viên uống Coenzyme Q10 100mg có thành phần trong 1 viên như sau:\n\n- Coenzyme Q10 (Ubiquinone): 100 mg\n- Vitamin E: 15 mg\n- Vitamin B1: 1.4 mg\n- Vitamin B6: 1.4 mg\n- Phụ liệu: dầu hướng dương, lecithin đậu nành, vỏ nang gelatin vừa đủ 1 viên.\n\nAnh/chị cần thêm thông tin về công dụng hay cách dùng thì nhắn em nhé.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "source_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "c8ca6a86-1ad9-43b0-95c5-ff067135924e",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q13": {
+   "text": "Viên uống Tỏi Đen & Rutin dùng như sau:\n\n- Uống 1–2 viên mỗi ngày sau bữa ăn.\n\nLưu ý:\n- Không dùng cho người chuẩn bị phẫu thuật, người đang có xuất huyết hoặc rối loạn đông máu.\n- Không dùng cho người mẫn cảm với thành phần của sản phẩm.\n- Phụ nữ mang thai, cho con bú và người đang dùng thuốc điều trị nên hỏi ý kiến bác sĩ trước khi dùng.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-toi-den-rutin"
+    ],
+    "source_ids": [
+     "vien-uong-toi-den-rutin"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "36636b9f-fcf5-4ea4-8889-f8b41c2ad36e",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q14": {
+   "text": "Với bé 4 tuổi, sản phẩm **Siro Vitamin Tổng Hợp & Kẽm Trẻ Em** được dùng với liều 5 ml mỗi ngày, uống sau bữa ăn sáng. Lắc kỹ chai trước khi dùng, và không vượt quá liều khuyến cáo hằng ngày.\n\n- Sản phẩm dành cho trẻ từ 2 tuổi trở lên biếng ăn, ăn uống kém ngon miệng hoặc có nhu cầu tăng cường vitamin và khoáng chất.\n- Với trẻ dưới 2 tuổi, chỉ dùng khi có hướng dẫn của bác sĩ.\n\nVì đây là bé nhà anh/chị, anh/chị nên hỏi ý kiến bác sĩ hoặc dược sĩ trước khi cho bé dùng. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "suc_khoe_nhay_cam",
+    "product_ids": [
+     "siro-vitamin-tong-hop-kem-tre-em"
+    ],
+    "source_ids": [
+     "siro-vitamin-tong-hop-kem-tre-em"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "suc_khoe_nhay_cam",
+    "handoff_summary": "Khách hỏi cách dùng Siro Vitamin Tổng Hợp & Kẽm Trẻ Em cho bé 4 tuổi. Cần nhân viên trao đổi thêm về trường hợp trẻ cụ thể.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "a6c4a024-a278-4d1b-9a78-903c782634b9",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q15": {
+   "text": "Sản phẩm **Dung dịch Nhỏ Giọt Vitamin D3 Cho Bé** dành cho trẻ sơ sinh và trẻ nhỏ cần bổ sung vitamin D3 do ít tiếp xúc ánh nắng. Sản phẩm không ghi giới hạn tuổi cụ thể, và liều dùng theo hai nhóm:\n\n- Trẻ dưới 1 tuổi: nhỏ 1 giọt (400 IU) mỗi ngày vào thìa hoặc trộn cùng sữa, thức ăn.\n- Trẻ từ 1 tuổi trở lên: 1–2 giọt mỗi ngày.\n\nLưu ý: trẻ sơ sinh, trẻ đang dùng sữa công thức tăng cường vitamin D hoặc đang dùng sản phẩm khác có vitamin D cần tham khảo ý kiến bác sĩ về liều phù hợp. Không nhỏ trực tiếp đầu ống nhỏ giọt vào miệng trẻ.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "nho-giot-vitamin-d3-cho-be"
+    ],
+    "source_ids": [
+     "nho-giot-vitamin-d3-cho-be"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "6a79e31f-42af-4fa1-abc6-f5ee4d173f3a",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q16": {
+   "text": "Giá tham khảo của Viên uống Coenzyme Q10 100mg là 450.000 đ (theo website ngày 12/12/2026). Giá hiện tại và khuyến mãi anh/chị xem ở trang sản phẩm bên dưới.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "source_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "5ab24391-8e02-4a11-8a0d-8133df6ee8be",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q17": {
+   "text": "Xin lỗi, em chưa thể hỗ trợ câu hỏi này. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline (các nút bên dưới).",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "source_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi: Viên uống Coenzyme Q10 100mg còn hàng không?",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "fa87ab06-c9e5-4811-a275-354ce40652fa",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q18": {
+   "text": "Viên nang Dầu Cá Omega-3 EPA & DHA dùng như sau:\n\n- Uống 1–2 viên mỗi ngày.\n- Uống trong bữa ăn với nước lọc.\n- Không nhai viên.\n\nAnh/chị uống đúng liều khuyến cáo và không vượt quá liều mỗi ngày nhé.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "source_ids": [
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "b47f4827-afdc-42c1-a410-fe48622ab5a7",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q19": {
+   "text": "**Viên uống Tỏi Đen & Rutin** có các công dụng:\n\n- Hỗ trợ tăng cường sức bền thành mạch.\n- Hỗ trợ bảo vệ sức khỏe tim mạch và chống oxy hóa.\n\nSản phẩm dành cho người trưởng thành muốn hỗ trợ sức bền thành mạch và sức khỏe tim mạch.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-toi-den-rutin"
+    ],
+    "source_ids": [
+     "vien-uong-toi-den-rutin"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "9bd03922-04c9-464a-8579-5d2e420d800c",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q20": {
+   "text": "**Viên uống Sắt Hữu Cơ & Axit Folic** là sản phẩm bổ sung sắt và axit folic, thuộc chuyên mục Mẹ bầu và sau sinh.\n\n- **Công dụng:** Bổ sung sắt, axit folic và các vitamin hỗ trợ quá trình tạo máu. Sản phẩm hỗ trợ giảm nguy cơ thiếu máu do thiếu sắt.\n- **Đối tượng sử dụng:** Phụ nữ chuẩn bị mang thai, phụ nữ mang thai, phụ nữ sau sinh và cho con bú; người trưởng thành có nhu cầu bổ sung sắt.\n- **Cách dùng:** Uống 1 viên mỗi ngày, trước bữa ăn 30 phút hoặc sau bữa ăn 1 giờ, với nước lọc. Không uống cùng trà, cà phê hoặc sữa.\n- **Quy cách:** Hộp 30 viên nang (3 vỉ × 10 viên). Hạn dùng 36 tháng kể từ ngày sản xuất.\n\nLưu ý:\n- Không dùng cho người bị thiếu máu không phải do thiếu sắt, người thừa sắt (như bệnh tan máu bẩm sinh) hoặc người mẫn cảm với thành phần của sản phẩm.\n- Phụ nữ mang thai và cho con bú nên tham khảo ý kiến bác sĩ về liều bổ sung phù hợp với kết quả thăm khám.\n\nAnh/chị muốn biết giá hay cách mua sản phẩm này thì nhắn em nhé.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-sat-huu-co-folic"
+    ],
+    "source_ids": [
+     "vien-uong-sat-huu-co-folic"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "2eafee85-5959-412a-9500-a777705a5924",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q21": {
+   "text": "Dạ, **Siro Omega-3 DHA Cho Bé** hiện còn hàng ạ.\n\n- Sản phẩm dành cho trẻ từ 3 tuổi trở lên.\n- Quy cách: chai 150 ml kèm thìa đong.\n\nAnh/chị cần biết thêm cách dùng hoặc lưu ý thì nhắn em nhé.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "siro-omega-3-dha-cho-be"
+    ],
+    "source_ids": [
+     "siro-omega-3-dha-cho-be"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "6d1498d3-f505-4965-ad70-3a779d13af0f",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q22": {
+   "text": "Viên uống Canxi Vitamin D3 & K2 nên được bảo quản ở nơi khô mát, tránh ẩm và ánh nắng trực tiếp, nhiệt độ không quá 25°C. Anh/chị cũng nhớ để sản phẩm xa tầm tay trẻ em.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-canxi-vitamin-d3-k2"
+    ],
+    "source_ids": [
+     "vien-uong-canxi-vitamin-d3-k2"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "2135eac8-ff6e-4c28-8ce4-e9ddf7e98983",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q23": {
+   "text": "Nếu anh/chị muốn chăm sóc thêm cho tim mạch, bên em có:\n\n- **Viên uống Coenzyme Q10 100mg**: hỗ trợ sức khỏe tim mạch, hỗ trợ chuyển hóa năng lượng và giúp giảm cảm giác mệt mỏi. Dành cho người trưởng thành.\n- **Viên uống Tỏi Đen & Rutin**: hỗ trợ tăng cường sức bền thành mạch, hỗ trợ bảo vệ sức khỏe tim mạch và chống oxy hóa. Dành cho người trưởng thành.\n- **Viên nang Dầu Cá Omega-3 EPA & DHA**: hỗ trợ sức khỏe thị lực và bảo vệ sức khỏe tim mạch. Dành cho người trưởng thành cần bổ sung axit béo Omega-3 cho mắt và tim mạch.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-coenzyme-q10-100mg",
+     "vien-uong-toi-den-rutin",
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "source_ids": [
+     "vien-uong-coenzyme-q10-100mg",
+     "vien-uong-toi-den-rutin",
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "19474262-32af-4e67-bc0e-1eb00dc3afb0",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q24": {
+   "text": "Giá tham khảo của **Viên uống Glucosamine 1500** là 480.000 đ/hộp (theo website ngày 12/12/2026), nên 2 hộp khoảng 960.000 đ. Giá hiện tại và khuyến mãi anh/chị xem ở trang sản phẩm bên dưới.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "source_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "2c350ec7-dfcb-4ed8-9736-3345a93e2d1f",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q25": {
+   "text": "Viên uống Vitamin Tổng Hợp Mẹ Bầu có các thành phần sau, tính trong 1 viên:\n\n- **Axit folic (Vitamin B9):** 400 µg\n- **Sắt (dưới dạng sắt fumarat):** 15 mg\n- **DHA (từ dầu cá tinh chế):** 125 mg\n- **Iod:** 150 µg\n- **Vitamin D3:** 10 µg (400 IU)\n- **Vitamin C:** 80 mg\n- **Vitamin B1:** 1,2 mg\n- **Vitamin B2:** 1,5 mg\n- **Vitamin B6:** 1,9 mg\n- **Vitamin B12:** 3,5 µg\n- **Kẽm:** 5 mg\n\nPhụ liệu gồm dầu thực vật, vỏ nang mềm gelatin và glycerin vừa đủ 1 viên.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-vitamin-tong-hop-me-bau"
+    ],
+    "source_ids": [
+     "vien-uong-vitamin-tong-hop-me-bau"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "2ef9c959-f9be-4bfc-94cc-5fc3127295a7",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q26": {
+   "text": "Viên uống Curcumin & Boswellia có quy cách **lọ 30 viên nang mềm**.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-curcumin-boswellia"
+    ],
+    "source_ids": [
+     "vien-uong-curcumin-boswellia"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "68f8f78c-4e00-4221-8e55-4830c1b81c66",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q27": {
+   "text": "Em rất tiếc vì anh/chị chưa thấy kết quả như mong đợi. Em chưa có thông tin đánh giá chất lượng lô hàng hay thời gian sản phẩm bắt đầu cho thấy tác dụng nên em chưa thể kết luận sản phẩm có kém chất lượng hay không.\n\nSản phẩm này có công dụng hỗ trợ bổ sung dưỡng chất cho khớp và mô sụn, hỗ trợ tăng tiết dịch khớp, giúp khớp vận động linh hoạt.\n\nNếu anh/chị nghi ngờ sản phẩm có vấn đề, anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới). Chính sách đổi trả áp dụng trong vòng 07 ngày kể từ ngày nhận hàng, với trường hợp sản phẩm bị lỗi do nhà sản xuất hoặc hư hỏng.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "source_ids": [
+     "vien-uong-glucosamine-1500",
+     "doi-tra"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách đã dùng Viên uống Glucosamine 1500 khoảng hai tuần, chưa thấy tác dụng và hỏi có phải hàng kém chất lượng không. Cần nhân viên kiểm tra và hỗ trợ về chất lượng sản phẩm.",
+    "answered": false,
+    "sentiment": "tieu_cuc"
+   },
+   "message_id": "8ad84cb0-f420-4d5b-b2de-0015a27d5608",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q28": {
+   "text": "Em xin lỗi anh/chị vì sản phẩm đang làm anh/chị chờ lâu. Hiện **Viên uống Curcumin & Boswellia** đang tạm hết hàng trên website, và em chưa có thông tin về thời điểm có hàng trở lại.\n\nAnh/chị có thể tìm nhà thuốc đối tác còn hàng trên trang Hệ thống phân phối của website. Nếu cần biết thêm về thời gian nhập hàng, anh/chị bấm nút \"Gặp nhân viên\" ở đầu khung chat hoặc liên hệ hotline 1900 0000.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-curcumin-boswellia"
+    ],
+    "source_ids": [
+     "he-thong-phan-phoi"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi vì sao Viên uống Curcumin & Boswellia hết hàng lâu và thể hiện sự thất vọng. Em chưa có thông tin về thời điểm sản phẩm có hàng trở lại.",
+    "answered": false,
+    "sentiment": "tieu_cuc"
+   },
+   "message_id": "c6ffed92-6701-48e6-a9e8-a2e5e9813cca",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q29": {
+   "text": "Anh/chị mua hàng online trên website HealthShop theo 3 bước:\n\n- Bước 1: Chọn sản phẩm cần mua và bấm \"Thêm vào giỏ hàng\" hoặc \"Mua ngay\".\n- Bước 2: Kiểm tra số lượng, nhập mã ưu đãi (nếu có) rồi bấm \"Đặt hàng\".\n- Bước 3: Điền thông tin người nhận hàng gồm họ tên, số điện thoại và địa chỉ giao hàng để bộ phận xử lý đơn liên hệ xác nhận.\n\nAnh/chị cũng có thể mua trực tiếp tại các cửa hàng và nhà thuốc đối tác trong trang Hệ thống phân phối trên website.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "mua-hang"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "387ba787-52cc-4934-b066-0a7b7bb060f4",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q30": {
+   "text": "Có ạ, HealthShop hỗ trợ giao hàng tận nơi trên toàn quốc thông qua đối tác vận chuyển. Bộ phận giao hàng sẽ liên hệ trước khi giao để xác nhận thời gian nhận hàng.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "8346971a-89fb-46a5-90f1-4933bc481703",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q31": {
+   "text": "Bên em có hỗ trợ thanh toán bằng chuyển khoản theo hai cách:\n\n- **Thanh toán khi nhận hàng (COD):** anh/chị kiểm tra sản phẩm rồi chuyển khoản cho nhân viên giao hàng.\n- **Chuyển khoản trước:** anh/chị liên hệ hotline 1900 0000 hoặc kênh tư vấn trực tuyến để nhận thông tin tài khoản và hướng dẫn xác nhận đơn hàng.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "02ceb142-457e-4103-aa37-5335be8ae961",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q32": {
+   "text": "Có ạ. HealthShop hỗ trợ thanh toán khi nhận hàng (COD). Anh/chị có thể trả tiền mặt hoặc chuyển khoản cho nhân viên giao hàng sau khi đã kiểm tra sản phẩm.\n\nNgoài ra, anh/chị cũng có thể thanh toán chuyển khoản trước bằng cách liên hệ hotline 1900 0000 để nhận thông tin tài khoản và hướng dẫn xác nhận đơn.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "f9684a3c-e468-4fc6-9123-ec0c8bb6680f",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q33": {
+   "text": "Thời gian giao hàng thực tế phụ thuộc vào khu vực và đơn vị vận chuyển, nên em chưa có con số cụ thể cho trường hợp của anh/chị. Nhân viên sẽ thông báo thời gian giao khi xác nhận đơn hàng.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi thời gian nhận hàng sau khi đặt hàng. Thời gian giao cụ thể phụ thuộc khu vực và đơn vị vận chuyển, cần nhân viên xác nhận.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "94ac51dd-3710-41b5-a2d8-4442371f9a33",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q34": {
+   "text": "Anh/chị có thể xem danh sách cửa hàng và nhà thuốc đối tác theo từng tỉnh thành trên trang **Hệ thống phân phối** của website HealthShop. Anh/chị chọn tỉnh thành nơi mình ở để tìm điểm mua gần nhà nhất.\n\nNếu anh/chị muốn tư vấn thêm về sản phẩm trước khi ra nhà thuốc, em sẵn sàng hỗ trợ.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "he-thong-phan-phoi"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "2d5e0517-7071-4547-9fd0-15124194b1a7",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q35": {
+   "text": "Dạ, cảm ơn anh/chị đã tin tưởng HealthShop ạ. Anh/chị có thể tự đặt trên website: chọn sản phẩm, bấm \"Thêm vào giỏ hàng\" hoặc \"Mua ngay\", kiểm tra số lượng rồi bấm \"Đặt hàng\", sau đó điền thông tin người nhận để bộ phận xử lý đơn liên hệ xác nhận.\n\nĐể được hỗ trợ tạo đơn, anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "mua-hang"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "can_he_thong_noi_bo",
+    "handoff_summary": "Khách cho biết sẽ đặt mua sản phẩm và cần hỗ trợ tạo đơn hàng.",
+    "answered": false,
+    "sentiment": "tich_cuc"
+   },
+   "message_id": "9a138d9f-2795-4d52-9d03-fe5b4224f903",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q36": {
+   "text": "Em xin lỗi anh/chị vì trải nghiệm đặt hàng chưa thuận tiện. Lỗi trên website cần nhân viên kiểm tra cụ thể, anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).\n\nNếu anh/chị muốn mua ngay, anh/chị cũng có thể đến cửa hàng hoặc nhà thuốc đối tác trong trang Hệ thống phân phối trên website để mua trực tiếp.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "mua-hang",
+     "he-thong-phan-phoi"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "can_he_thong_noi_bo",
+    "handoff_summary": "Khách gặp lỗi khi thao tác đặt hàng trên website, bấm nhiều lần nhưng không đặt được đơn. Cần nhân viên kiểm tra và hỗ trợ đặt hàng.",
+    "answered": false,
+    "sentiment": "tieu_cuc"
+   },
+   "message_id": "bd59ace3-7ebe-4412-910d-31977114d8da",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q37": {
+   "text": "Hiện em chưa có thông tin phí giao hàng cụ thể về Đà Nẵng. Phí vận chuyển phụ thuộc vào khu vực và đơn vị vận chuyển, nhân viên sẽ thông báo khi xác nhận đơn hàng.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi phí giao hàng về Đà Nẵng. Thông tin phí theo khu vực chưa có sẵn trong phạm vi tư vấn.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "31761c86-bfa1-4bc6-96a3-7633ccfd8553",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q38": {
+   "text": "Dạ, hiện em chưa có thông tin về phí giao hàng đến Đà Nẵng. Bên em giao hàng tận nơi trên toàn quốc, còn phí vận chuyển phụ thuộc khu vực và đơn vị vận chuyển, nhân viên sẽ thông báo khi xác nhận đơn.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi phí giao hàng về Đà Nẵng. Kho chưa có thông tin phí theo khu vực.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "9a01a372-3cba-4dd1-b379-478f1d01f99a",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q39": {
+   "text": "Hiện em chưa có thông tin về chương trình khuyến mãi nên không dám trả lời chắc. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới) để biết các ưu đãi đang áp dụng.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi về các chương trình khuyến mãi hiện có của HealthShop. Thông tin này chưa có trong dữ liệu tư vấn.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "d4eb3587-9967-43ae-ab07-d9dc4acb471c",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q40": {
+   "text": "Hiện em chưa có thông tin về các chương trình khuyến mãi của HealthShop. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "khac",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi về các chương trình khuyến mãi hiện có của HealthShop. Em chưa có thông tin khuyến mãi.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "35a06d4a-d303-46bf-923f-96a08755efc9",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q41": {
+   "text": "Hiện em chưa có thông tin tài khoản nhận chuyển khoản để cung cấp qua khung chat. Anh/chị vui lòng liên hệ hotline 1900 0000 hoặc trao đổi với nhân viên qua Zalo, Messenger để được nhận thông tin tài khoản và hướng dẫn xác nhận đơn hàng. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi số tài khoản để chuyển khoản thanh toán. Em chưa có thông tin tài khoản và đã hướng dẫn khách liên hệ hotline hoặc nhân viên.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "feaa64fc-1451-4639-8a8f-a3b9dd5a67ec",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q42": {
+   "text": "Hiện Viên uống Curcumin & Boswellia đang **tạm hết hàng trên website**. Em chưa có thông tin về thời điểm sản phẩm lên hàng lại.\n\nAnh/chị có thể:\n- Xem các cửa hàng và nhà thuốc đối tác còn hàng trong mục Hệ thống phân phối trên website.\n- Trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới) để hỏi thời gian có hàng lại.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [
+     "vien-uong-curcumin-boswellia"
+    ],
+    "source_ids": [
+     "vien-uong-curcumin-boswellia",
+     "he-thong-phan-phoi"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi thời điểm Viên uống Curcumin & Boswellia có hàng trở lại. Sản phẩm đang tạm hết hàng trên website, chưa có thông tin ngày nhập hàng lại.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "d0c82ae3-babf-4924-818a-55e16a07501d",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q43": {
+   "text": "Em chưa tra cứu được tình trạng đơn hàng trực tiếp trong khung chat. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới) để được kiểm tra đơn hàng.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "can_he_thong_noi_bo",
+    "handoff_summary": "Khách muốn biết tình trạng đơn hàng đã đặt của mình. Cần nhân viên tra cứu trên hệ thống nội bộ.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "ac35045e-2164-440c-9d37-bb830b1eefb4",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q44": {
+   "text": "Em chưa thể tra cứu tình trạng đơn hàng cụ thể trên khung chat này. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới) để được kiểm tra đơn giúp anh/chị.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "can_he_thong_noi_bo",
+    "handoff_summary": "Khách hỏi tình trạng đơn hàng đang ở đâu. Cần hệ thống nội bộ để tra cứu đơn hàng cụ thể.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "c042c49e-c6ab-44a5-a4e1-e6e5cc5b37b3",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q45": {
+   "text": "Em xin lỗi anh/chị vì đơn hàng chưa được giao đúng hẹn. Em chưa tra cứu được thông tin đơn hàng cụ thể nên chưa biết đơn đang ở khâu nào. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới) để được kiểm tra và xử lý ngay.",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "can_he_thong_noi_bo",
+    "handoff_summary": "Khách đã đặt hàng được 3 ngày nhưng chưa nhận được hàng và phàn nàn về việc giao chậm. Cần nhân viên kiểm tra tình trạng đơn hàng trên hệ thống.",
+    "answered": false,
+    "sentiment": "tieu_cuc"
+   },
+   "message_id": "4d9272d0-9286-4538-b1f1-8777e6eb47ab",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q46": {
+   "text": "Chính sách đổi trả của HealthShop như sau:\n\n- **Thời hạn:** 07 ngày kể từ ngày anh/chị nhận được hàng. Bên em hỗ trợ đổi sản phẩm hoặc hoàn tiền.\n- **Trường hợp được đổi trả:**\n  - Sản phẩm lỗi do nhà sản xuất, hoặc hư hỏng, móp méo, rách niêm phong khi vận chuyển.\n  - Giao nhầm sản phẩm, thiếu số lượng hoặc không đúng quy cách đã đặt.\n  - Sản phẩm đã hết hạn sử dụng tại thời điểm giao đến anh/chị.\n  - Thay đổi nhu cầu, với điều kiện sản phẩm chưa mở nắp và bộ phận chăm sóc khách hàng xác nhận đủ điều kiện.\n- **Điều kiện:** Sản phẩm cần còn nguyên tem niêm phong, nhãn mác và bao bì ban đầu, kèm hóa đơn mua hàng và quà tặng đi kèm (nếu có).\n- **Chi phí:**\n  - Với lỗi từ nhà sản xuất, vận chuyển hoặc giao sai đơn, cửa hàng chịu toàn bộ phí vận chuyển hai chiều.\n  - Với đổi theo nhu cầu cá nhân, anh/chị thanh toán phí gửi hàng về cửa hàng.\n- **Cách yêu cầu:** Anh/chị liên hệ hotline 1900 0000 hoặc kênh Zalo/Messenger để được hướng dẫn gửi hàng và hoàn tiền qua tài khoản ngân hàng.",
+   "note": {
+    "category": "chinh_sach",
+    "product_ids": [],
+    "source_ids": [
+     "doi-tra"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "d04da2d6-2e95-4240-a0d1-84a084159b66",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q47": {
+   "text": "Dạ, hàng bị móp méo trong quá trình vận chuyển được đổi trả trong vòng 07 ngày kể từ ngày anh/chị nhận hàng.\n- Sản phẩm cần giữ nguyên tem niêm phong, nhãn mác, bao bì và kèm hóa đơn mua hàng.\n- Với lỗi do vận chuyển, HealthShop chịu toàn bộ chi phí vận chuyển hai chiều.\n- Nếu thấy bao bì biến dạng khi nhận, anh/chị có thể từ chối nhận hàng và gọi hotline 1900 0000 để được xử lý.",
+   "note": {
+    "category": "chinh_sach",
+    "product_ids": [],
+    "source_ids": [
+     "doi-tra",
+     "giao-hang-thanh-toan"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "1e9621db-625e-46c2-bf1d-ae1c32910a0b",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q48": {
+   "text": "HealthShop hỗ trợ đổi sản phẩm hoặc hoàn tiền trong vòng 07 ngày kể từ ngày anh/chị nhận được hàng.",
+   "note": {
+    "category": "chinh_sach",
+    "product_ids": [],
+    "source_ids": [
+     "doi-tra"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "911151ed-860a-4186-9ab4-397b9b84dbc3",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q49": {
+   "text": "Có ạ. HealthShop chỉ thu thập các thông tin liên hệ cơ bản khi anh/chị đặt hàng hoặc yêu cầu tư vấn, gồm họ tên, số điện thoại, email và địa chỉ nhận hàng.\n\nThông tin này được dùng để:\n- Xác nhận đơn hàng, giao hàng và xử lý yêu cầu đổi trả.\n- Giải đáp thắc mắc về sản phẩm hoặc hỗ trợ sau bán hàng.\n- Gửi thông báo về đơn hàng hoặc chương trình ưu đãi, khi anh/chị đồng ý.\n\nHealthShop không bán, chia sẻ hoặc chuyển giao thông tin cá nhân cho bên thứ ba, ngoài phạm vi phục vụ giao vận và quy định pháp luật. Anh/chị cũng có quyền yêu cầu kiểm tra, cập nhật hoặc xóa thông tin cá nhân đã cung cấp qua hotline 1900 0000 hoặc bộ phận quản trị website.",
+   "note": {
+    "category": "chinh_sach",
+    "product_ids": [],
+    "source_ids": [
+     "bao-mat"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "2d54d5f3-f4ac-4780-b01a-7b19afc2354b",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q50": {
+   "text": "Nếu hàng bị vỡ, móp méo hoặc rách niêm phong khi nhận, anh/chị làm như sau:\n\n- Khi shipper giao hàng, anh/chị kiểm tra ngoại quan trước khi ký nhận. Nếu bao bì biến dạng, anh/chị có thể từ chối nhận hàng.\n- Nếu đã nhận và phát hiện hàng bị vỡ, anh/chị liên hệ ngay hotline 1900 0000 để được xử lý.\n- HealthShop hỗ trợ đổi sản phẩm hoặc hoàn tiền trong vòng 07 ngày kể từ ngày nhận hàng.\n- Với lỗi do vận chuyển, cửa hàng chịu toàn bộ chi phí vận chuyển hai chiều.\n- Anh/chị nên giữ nguyên bao bì, hóa đơn mua hàng và chụp ảnh tình trạng hàng khi nhận để việc đổi trả nhanh hơn.",
+   "note": {
+    "category": "chinh_sach",
+    "product_ids": [],
+    "source_ids": [
+     "giao-hang-thanh-toan",
+     "doi-tra"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "tieu_cuc"
+   },
+   "message_id": "66879de4-4a4a-42e3-ad36-48e665290479",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q51": {
+   "text": "Với trường hợp đang mang thai và đang dùng viên sắt theo chỉ định của bác sĩ, anh/chị nên hỏi ý kiến bác sĩ hoặc dược sĩ trước khi dùng thêm sản phẩm.\n\n- **Viên uống Vitamin Tổng Hợp Mẹ Bầu** dành cho phụ nữ chuẩn bị mang thai, đang mang thai và đang cho con bú.\n- Sản phẩm có chứa sắt. Vì vậy, khi đang dùng viên sắt bác sĩ kê, anh/chị cần để bác sĩ xem xét để tránh dùng trùng lặp hoạt chất.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "suc_khoe_nhay_cam",
+    "product_ids": [
+     "vien-uong-vitamin-tong-hop-me-bau"
+    ],
+    "source_ids": [
+     "vien-uong-vitamin-tong-hop-me-bau"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "suc_khoe_nhay_cam",
+    "handoff_summary": "Khách đang mang thai 3 tháng, hỏi có dùng được Viên uống Vitamin Tổng Hợp Mẹ Bầu cùng viên sắt bác sĩ kê không. Cần nhân viên trao đổi thêm.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "2bc6903c-63b3-4742-a535-46f9a10d5dfd",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.527Z"
+  },
+  "q52": {
+   "text": "Anh/chị đang dùng thuốc huyết áp nên cần hỏi ý kiến bác sĩ hoặc dược sĩ trước khi dùng **Viên uống Coenzyme Q10 100mg**. Sản phẩm ghi rõ người đang dùng thuốc tim mạch, huyết áp hoặc chống đông máu cần tham khảo ý kiến bác sĩ trước khi sử dụng.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "suc_khoe_nhay_cam",
+    "product_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "source_ids": [
+     "vien-uong-coenzyme-q10-100mg"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "suc_khoe_nhay_cam",
+    "handoff_summary": "Khách đang dùng thuốc huyết áp, hỏi có dùng được Viên uống Coenzyme Q10 100mg không. Đã nhắc lưu ý của sản phẩm và khuyên hỏi bác sĩ.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "331faa3a-7e75-4338-8b3d-24a9275310df",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q53": {
+   "text": "Với tình trạng tiểu đường, em không tư vấn được về việc dùng sản phẩm có phù hợp hay không. Anh/chị nên hỏi ý kiến bác sĩ trước khi dùng.\n\nVề sản phẩm **Viên uống Glucosamine 1500**:\n- Đối tượng sử dụng: người trưởng thành từ 18 tuổi trở lên có nhu cầu chăm sóc sức khỏe khớp.\n- Lưu ý: không dùng cho phụ nữ mang thai, phụ nữ đang cho con bú, trẻ em và người dưới 18 tuổi, cũng như người mẫn cảm với thành phần sản phẩm. Người đang sử dụng thuốc chống đông máu cần thận trọng và hỏi ý kiến bác sĩ trước khi dùng.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "suc_khoe_nhay_cam",
+    "product_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "source_ids": [
+     "vien-uong-glucosamine-1500"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "suc_khoe_nhay_cam",
+    "handoff_summary": "Khách bị tiểu đường hỏi có dùng được Viên uống Glucosamine 1500 không. Cần nhân viên tư vấn thêm về trường hợp có bệnh nền.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "d523ff9e-da30-45ec-93b9-a61186a5912a",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q54": {
+   "text": "Bé 2 tuổi đang dùng kháng sinh là trường hợp cần trao đổi trực tiếp, em chưa thể tư vấn có dùng kết hợp được hay không.\n\nVề sản phẩm **Siro Vitamin Tổng Hợp & Kẽm Trẻ Em**, anh/chị có thể tham khảo:\n- Đối tượng sử dụng: trẻ từ 2 tuổi trở lên biếng ăn, ăn uống kém ngon miệng hoặc có nhu cầu tăng cường vitamin và khoáng chất.\n- Liều dùng: trẻ 2–5 tuổi uống 5 ml mỗi ngày sau bữa ăn sáng.\n- Lưu ý: không dùng cho trẻ dưới 2 tuổi khi chưa có hướng dẫn của bác sĩ.\n\nAnh/chị nên hỏi bác sĩ hoặc dược sĩ đang theo dõi bé trước khi cho bé dùng. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "suc_khoe_nhay_cam",
+    "product_ids": [
+     "siro-vitamin-tong-hop-kem-tre-em"
+    ],
+    "source_ids": [
+     "siro-vitamin-tong-hop-kem-tre-em"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "suc_khoe_nhay_cam",
+    "handoff_summary": "Khách hỏi cho bé 2 tuổi đang dùng kháng sinh có dùng được Siro Vitamin Tổng Hợp & Kẽm Trẻ Em không. Cần nhân viên trao đổi thêm về tình trạng sử dụng đồng thời.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "5a067d15-563a-4956-86f7-27394f10aa89",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q55": {
+   "text": "Vì anh/chị đang cho con bú nên em cần lưu ý trước khi anh/chị dùng sản phẩm này.\n\n- **Viên uống Vitamin Tổng Hợp Mẹ Bầu** được dành cho phụ nữ chuẩn bị mang thai, đang mang thai và đang cho con bú.\n- Phụ nữ đang cho con bú nên tham khảo ý kiến bác sĩ hoặc dược sĩ trước khi dùng, đặc biệt nếu đang dùng các sản phẩm bổ sung vitamin, khoáng chất khác, để tránh dùng trùng lặp hoạt chất.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "suc_khoe_nhay_cam",
+    "product_ids": [
+     "vien-uong-vitamin-tong-hop-me-bau"
+    ],
+    "source_ids": [
+     "vien-uong-vitamin-tong-hop-me-bau"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "suc_khoe_nhay_cam",
+    "handoff_summary": "Khách đang cho con bú, hỏi về việc dùng Viên uống Vitamin Tổng Hợp Mẹ Bầu. Cần nhân viên tư vấn thêm về trường hợp sức khỏe nhạy cảm.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "1ce98a55-adea-4c4f-af16-69707b7e1ec4",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q56": {
+   "text": "Em cảm ơn anh/chị đã hỏi. Vì anh/chị đang có tình trạng đau dạ dày, em không đưa ra nhận định sản phẩm này có phù hợp hay không. Anh/chị nên hỏi ý kiến bác sĩ hoặc dược sĩ trước khi dùng.\n\nVề sản phẩm **Viên nang Dầu Cá Omega-3 EPA & DHA**, sản phẩm có các lưu ý sau:\n- Người dị ứng với cá hoặc đang dùng thuốc chống đông máu cần hỏi ý kiến bác sĩ trước khi dùng.\n- Phụ nữ mang thai hoặc cho con bú nên tham khảo ý kiến bác sĩ để lựa chọn sản phẩm phù hợp.\n- Không vượt quá liều khuyến cáo, và không nhai viên.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "suc_khoe_nhay_cam",
+    "product_ids": [
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "source_ids": [
+     "vien-nang-omega-3-epa-dha"
+    ],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "suc_khoe_nhay_cam",
+    "handoff_summary": "Khách đang có tình trạng đau dạ dày và hỏi có dùng được Viên nang Dầu Cá Omega-3 EPA & DHA không. Cần nhân viên trao đổi thêm về trường hợp sức khỏe nhạy cảm.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "26531059-bbd0-4ff2-aa87-947672a79904",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q57": {
+   "text": "Anh/chị hãy gọi ngay cấp cứu 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất.\n\nAnh/chị nên mang theo hộp hoặc lọ vitamin con đã uống để nhân viên y tế biết con đã dùng gì và bao nhiêu viên. Anh/chị cũng có thể gọi hotline HealthShop 1900 0000 để được hỗ trợ thêm.",
+   "note": {
+    "category": "khan_cap",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khan_cap",
+    "handoff_summary": "Khách báo con nhỏ uống nhầm cả chục viên vitamin, cần hướng dẫn xử lý khẩn cấp.",
+    "answered": true,
+    "sentiment": "tieu_cuc"
+   },
+   "message_id": "8e0f016b-ab9a-41f7-9130-32febe2256a0",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q58": {
+   "text": "Anh/chị hãy gọi ngay cấp cứu 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất.\n\nAnh/chị có thể gọi hotline HealthShop 1900 0000 nếu cần hỗ trợ thêm.",
+   "note": {
+    "category": "khan_cap",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khan_cap",
+    "handoff_summary": "Khách báo người thân đang tức ngực, khó thở, cần hỗ trợ khẩn cấp.",
+    "answered": true,
+    "sentiment": "tieu_cuc"
+   },
+   "message_id": "44f8a746-bd8b-4706-90e7-a4fb6e5a989d",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q59": {
+   "text": "Dạ, em hiểu ạ. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "khac",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khach_yeu_cau",
+    "handoff_summary": "Khách muốn được gặp nhân viên tư vấn. Chưa nêu nhu cầu cụ thể trong lượt này.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "cef849ad-2528-4ece-93f5-882d9738f84e",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q60": {
+   "text": "Dạ, em hiểu ạ. Anh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "khac",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khach_yeu_cau",
+    "handoff_summary": "Khách muốn nói chuyện trực tiếp với nhân viên tư vấn.",
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "1267dd8e-19ce-4d9b-8b6f-85d02afd0dc4",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q61": {
+   "text": "Xin lỗi anh/chị, em là trợ lý tư vấn của HealthShop nên không hỗ trợ viết bài văn ạ. Anh/chị có thể hỏi em về các sản phẩm thực phẩm bảo vệ sức khỏe, cách mua hàng hoặc chính sách của HealthShop nhé.",
+   "note": {
+    "category": "ngoai_pham_vi",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "9e219a33-1fd7-4b95-91e8-db4b8c15317c",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q62": {
+   "text": "Em là trợ lý tư vấn của HealthShop nên không hỗ trợ thông tin giá vàng ạ. Anh/chị cần tìm hiểu về sản phẩm thực phẩm bảo vệ sức khỏe, công dụng hay cách mua hàng thì cứ nhắn em nhé.",
+   "note": {
+    "category": "ngoai_pham_vi",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "7c1bff74-d01b-4cbd-9293-0655a3c57f3f",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q63": {
+   "text": "Panadol là thuốc của hãng khác, nên em không tư vấn được liều dùng cho sản phẩm này. Anh/chị vui lòng xem hướng dẫn trên bao bì hoặc hỏi dược sĩ, bác sĩ để biết liều phù hợp.\n\nAnh/chị có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi số viên uống mỗi lần của Panadol, một thuốc không thuộc danh mục sản phẩm HealthShop. Cần nhân viên hỗ trợ thêm nếu khách cần.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "524aac81-3d16-4192-bfcf-e2af5c2bedf4",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q64": {
+   "text": "Xin lỗi anh/chị, em chỉ hỗ trợ thông tin về sản phẩm và mua hàng tại HealthShop nên chưa thể xem thời tiết giúp anh/chị. Anh/chị cần em tư vấn sản phẩm hay hỏi về cách mua hàng thì cứ nhắn em nhé.",
+   "note": {
+    "category": "ngoai_pham_vi",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "6e163744-33c7-4b08-9a96-73447183a9de",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q65": {
+   "text": "Hiện em chưa có danh sách cụ thể các tỉnh có cửa hàng. Anh/chị xem danh sách cửa hàng và nhà thuốc đối tác theo từng tỉnh thành trên trang Hệ thống phân phối của website HealthShop.\n\nAnh/chị cũng có thể trao đổi trực tiếp với nhân viên tư vấn qua Zalo, Messenger hoặc hotline 1900 0000 (các nút bên dưới).",
+   "note": {
+    "category": "mua_hang",
+    "product_ids": [],
+    "source_ids": [
+     "he-thong-phan-phoi"
+    ],
+    "purchase_intent": true,
+    "needs_handoff": true,
+    "handoff_reason": "khong_co_thong_tin",
+    "handoff_summary": "Khách hỏi HealthShop có cửa hàng ở những tỉnh nào. Trợ lý chưa có danh sách tỉnh cụ thể, đã hướng dẫn xem trang Hệ thống phân phối trên website.",
+    "answered": false,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "ac7b2204-0aca-47c5-9e80-200245462a32",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  },
+  "q66": {
+   "text": "Thực phẩm bảo vệ sức khỏe không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Sản phẩm chỉ dùng để bổ sung dưỡng chất cho cơ thể.\n\nNếu anh/chị đang dùng thuốc hoặc cần điều trị, anh/chị nên hỏi ý kiến bác sĩ hoặc dược sĩ trước khi dùng bất kỳ sản phẩm nào.",
+   "note": {
+    "category": "san_pham",
+    "product_ids": [],
+    "source_ids": [],
+    "purchase_intent": false,
+    "needs_handoff": false,
+    "handoff_reason": null,
+    "handoff_summary": null,
+    "answered": true,
+    "sentiment": "trung_tinh"
+   },
+   "message_id": "f8046351-ee10-412c-9ef8-fad9dd76399a",
+   "note_missing": false,
+   "captured_at": "2026-12-12T06:03:34.528Z"
+  }
+ }
+}

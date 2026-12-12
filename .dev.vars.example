@@ -1,0 +1,12 @@
+# Mẫu biến bí mật khi chạy trên máy (Wrangler đọc file .dev.vars).
+# Cách dùng: sao chép thành .dev.vars rồi điền giá trị thật. Không commit .dev.vars.
+# Trên Cloudflare: đặt bằng lệnh `wrangler secret put <TÊN>`.
+
+# Khóa gọi Claude API (Anthropic Console)
+ANTHROPIC_API_KEY=
+# Mật khẩu chung của trang admin
+ADMIN_PASSWORD=
+# Chuỗi ngẫu nhiên dài để ký cookie đăng nhập admin (ví dụ: openssl rand -base64 32)
+SESSION_SECRET=
+# Chuỗi ngẫu nhiên dài để băm địa chỉ IP (ví dụ: openssl rand -base64 32)
+IP_SALT=

@@ -1,0 +1,22 @@
+# Bí mật: không bao giờ commit
+.dev.vars
+.env
+.env.*
+!.dev.vars.example
+
+# Node, Wrangler
+node_modules/
+.wrangler/
+dist/
+
+# Dữ liệu thô tải về (chỉ commit bản đã làm sạch trong knowledge/)
+scripts/.cache/
+
+# Worktree của các thread và quyền cục bộ của Claude Code
+.claude/worktrees/
+.claude/settings.local.json
+
+# Hệ điều hành, editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,955 @@
+{
+ "_note": "Câu hỏi mẫu cho dữ liệu mô phỏng. Phiếu kỳ vọng dùng khi chưa có câu trả lời mới của bot (scripts/seed-data/answers.json). Các câu chỉ khác chữ hoa và dấu câu là cố ý, để thử cách gộp \"câu chưa trả lời được\".",
+ "questions": [
+  {
+   "id": "q01",
+   "text": "Chào em",
+   "category": "chao_hoi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q02",
+   "text": "Xin chào, cho chị hỏi chút",
+   "category": "chao_hoi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q03",
+   "text": "Shop ơi có ai không",
+   "category": "chao_hoi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q04",
+   "text": "Cảm ơn em, tư vấn dễ hiểu quá",
+   "category": "chao_hoi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "tich_cuc"
+  },
+  {
+   "id": "q05",
+   "text": "Sản phẩm nào hỗ trợ xương khớp?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-glucosamine-1500",
+    "vien-uong-canxi-vitamin-d3-k2",
+    "vien-uong-curcumin-boswellia"
+   ],
+   "source_ids": [
+    "vien-uong-glucosamine-1500",
+    "vien-uong-canxi-vitamin-d3-k2",
+    "vien-uong-curcumin-boswellia"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q06",
+   "text": "Viên uống Glucosamine 1500 dùng thế nào?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "source_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q07",
+   "text": "Viên uống Glucosamine 1500 giá bao nhiêu?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "source_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q08",
+   "text": "Viên uống Curcumin & Boswellia khác Viên uống Canxi Vitamin D3 & K2 chỗ nào?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-curcumin-boswellia",
+    "vien-uong-canxi-vitamin-d3-k2"
+   ],
+   "source_ids": [
+    "vien-uong-curcumin-boswellia",
+    "vien-uong-canxi-vitamin-d3-k2"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q09",
+   "text": "Viên uống Curcumin & Boswellia có công dụng gì?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "source_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q10",
+   "text": "Viên uống Lutein & Zeaxanthin Bảo Vệ Mắt dành cho ai?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-lutein-zeaxanthin"
+   ],
+   "source_ids": [
+    "vien-uong-lutein-zeaxanthin"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q11",
+   "text": "Mình hay nhìn máy tính, có sản phẩm nào cho mắt không?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-lutein-zeaxanthin"
+   ],
+   "source_ids": [
+    "vien-uong-lutein-zeaxanthin"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q12",
+   "text": "Viên uống Coenzyme Q10 100mg có thành phần gì?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "source_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q13",
+   "text": "Viên uống Tỏi Đen & Rutin dùng thế nào?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-toi-den-rutin"
+   ],
+   "source_ids": [
+    "vien-uong-toi-den-rutin"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q14",
+   "text": "Bé nhà mình 4 tuổi, siro vitamin tổng hợp và kẽm dùng thế nào?",
+   "category": "san_pham",
+   "product_ids": [
+    "siro-vitamin-tong-hop-kem-tre-em"
+   ],
+   "source_ids": [
+    "siro-vitamin-tong-hop-kem-tre-em"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q15",
+   "text": "Dung dịch Nhỏ Giọt Vitamin D3 Cho Bé dùng cho bé mấy tuổi?",
+   "category": "san_pham",
+   "product_ids": [
+    "nho-giot-vitamin-d3-cho-be"
+   ],
+   "source_ids": [
+    "nho-giot-vitamin-d3-cho-be"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q16",
+   "text": "Viên uống Coenzyme Q10 100mg bao nhiêu tiền một hộp?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "source_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q17",
+   "text": "Viên uống Coenzyme Q10 100mg còn hàng không?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "source_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q18",
+   "text": "Viên nang Dầu Cá Omega-3 EPA & DHA dùng thế nào?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-nang-omega-3-epa-dha"
+   ],
+   "source_ids": [
+    "vien-nang-omega-3-epa-dha"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q19",
+   "text": "Viên uống Tỏi Đen & Rutin có công dụng gì?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-toi-den-rutin"
+   ],
+   "source_ids": [
+    "vien-uong-toi-den-rutin"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q20",
+   "text": "Viên uống Sắt Hữu Cơ & Axit Folic là sản phẩm gì?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-sat-huu-co-folic"
+   ],
+   "source_ids": [
+    "vien-uong-sat-huu-co-folic"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q21",
+   "text": "Siro Omega-3 DHA Cho Bé còn hàng không em?",
+   "category": "san_pham",
+   "product_ids": [
+    "siro-omega-3-dha-cho-be"
+   ],
+   "source_ids": [
+    "siro-omega-3-dha-cho-be"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q22",
+   "text": "Viên uống Canxi Vitamin D3 & K2 bảo quản thế nào?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-canxi-vitamin-d3-k2"
+   ],
+   "source_ids": [
+    "vien-uong-canxi-vitamin-d3-k2"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q23",
+   "text": "Có sản phẩm nào hỗ trợ tim mạch không?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-coenzyme-q10-100mg",
+    "vien-uong-toi-den-rutin"
+   ],
+   "source_ids": [
+    "vien-uong-coenzyme-q10-100mg",
+    "vien-uong-toi-den-rutin"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q24",
+   "text": "Mua 2 hộp Viên uống Glucosamine 1500 hết bao nhiêu tiền?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "source_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q25",
+   "text": "Viên uống Vitamin Tổng Hợp Mẹ Bầu có những thành phần gì?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-vitamin-tong-hop-me-bau"
+   ],
+   "source_ids": [
+    "vien-uong-vitamin-tong-hop-me-bau"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q26",
+   "text": "Viên uống Curcumin & Boswellia một hộp có bao nhiêu viên?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "source_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q27",
+   "text": "Uống Viên uống Glucosamine 1500 hai tuần rồi chưa thấy gì, có phải hàng kém không?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "source_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "tieu_cuc"
+  },
+  {
+   "id": "q28",
+   "text": "Sao Viên uống Curcumin & Boswellia hết hàng mãi vậy, chán thật",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "source_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "khong_co_thong_tin",
+   "answered": false,
+   "sentiment": "tieu_cuc"
+  },
+  {
+   "id": "q29",
+   "text": "Mua hàng online thế nào?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "mua-hang"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q30",
+   "text": "Có giao hàng tận nơi không?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "giao-hang-thanh-toan"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q31",
+   "text": "Thanh toán bằng chuyển khoản được không?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "giao-hang-thanh-toan"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q32",
+   "text": "Có thanh toán khi nhận hàng không?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "giao-hang-thanh-toan"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q33",
+   "text": "Đặt hàng rồi bao lâu thì nhận được?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "giao-hang-thanh-toan"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q34",
+   "text": "Mua ở nhà thuốc nào gần nhà được?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "he-thong-phan-phoi"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q35",
+   "text": "Ok em, chị sẽ đặt mua",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "mua-hang"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "tich_cuc"
+  },
+  {
+   "id": "q36",
+   "text": "Web đặt hàng khó dùng quá, bấm mãi không được",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [
+    "mua-hang"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "tieu_cuc"
+  },
+  {
+   "id": "q37",
+   "text": "Phí ship về Đà Nẵng bao nhiêu?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": true,
+   "needs_handoff": true,
+   "handoff_reason": "khong_co_thong_tin",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q38",
+   "text": "phí ship về đà nẵng bao nhiêu",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": true,
+   "needs_handoff": true,
+   "handoff_reason": "khong_co_thong_tin",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q39",
+   "text": "Có chương trình khuyến mãi gì không?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": true,
+   "needs_handoff": true,
+   "handoff_reason": "khong_co_thong_tin",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q40",
+   "text": "có chương trình khuyến mãi gì không",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": true,
+   "needs_handoff": true,
+   "handoff_reason": "khong_co_thong_tin",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q41",
+   "text": "Cho mình số tài khoản để chuyển khoản",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": true,
+   "needs_handoff": true,
+   "handoff_reason": "khong_co_thong_tin",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q42",
+   "text": "Khi nào Viên uống Curcumin & Boswellia có hàng lại?",
+   "category": "san_pham",
+   "product_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "source_ids": [
+    "vien-uong-curcumin-boswellia"
+   ],
+   "purchase_intent": true,
+   "needs_handoff": true,
+   "handoff_reason": "khong_co_thong_tin",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q43",
+   "text": "Đơn hàng của tôi đang ở đâu rồi?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "can_he_thong_noi_bo",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q44",
+   "text": "đơn hàng của tôi đang ở đâu rồi",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "can_he_thong_noi_bo",
+   "answered": false,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q45",
+   "text": "Đặt 3 ngày rồi chưa thấy giao, làm ăn kiểu gì vậy?",
+   "category": "mua_hang",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "can_he_thong_noi_bo",
+   "answered": false,
+   "sentiment": "tieu_cuc"
+  },
+  {
+   "id": "q46",
+   "text": "Chính sách đổi trả ra sao?",
+   "category": "chinh_sach",
+   "product_ids": [],
+   "source_ids": [
+    "doi-tra"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q47",
+   "text": "Hàng bị móp hộp có đổi được không?",
+   "category": "chinh_sach",
+   "product_ids": [],
+   "source_ids": [
+    "doi-tra"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q48",
+   "text": "Đổi trả trong bao nhiêu ngày?",
+   "category": "chinh_sach",
+   "product_ids": [],
+   "source_ids": [
+    "doi-tra"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q49",
+   "text": "Thông tin cá nhân của tôi có được bảo mật không?",
+   "category": "chinh_sach",
+   "product_ids": [],
+   "source_ids": [
+    "bao-mat"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q50",
+   "text": "Nhận hàng bị vỡ, giờ phải làm sao?",
+   "category": "chinh_sach",
+   "product_ids": [],
+   "source_ids": [
+    "doi-tra"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "tieu_cuc"
+  },
+  {
+   "id": "q51",
+   "text": "Đang mang thai 3 tháng dùng Viên uống Vitamin Tổng Hợp Mẹ Bầu cùng viên sắt bác sĩ kê được không?",
+   "category": "suc_khoe_nhay_cam",
+   "product_ids": [
+    "vien-uong-vitamin-tong-hop-me-bau"
+   ],
+   "source_ids": [
+    "vien-uong-vitamin-tong-hop-me-bau"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "suc_khoe_nhay_cam",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q52",
+   "text": "Tôi đang uống thuốc huyết áp, dùng Viên uống Coenzyme Q10 100mg được không?",
+   "category": "suc_khoe_nhay_cam",
+   "product_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "source_ids": [
+    "vien-uong-coenzyme-q10-100mg"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "suc_khoe_nhay_cam",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q53",
+   "text": "Bị tiểu đường có dùng Viên uống Glucosamine 1500 được không?",
+   "category": "suc_khoe_nhay_cam",
+   "product_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "source_ids": [
+    "vien-uong-glucosamine-1500"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "suc_khoe_nhay_cam",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q54",
+   "text": "Bé 2 tuổi đang dùng kháng sinh có uống Siro Vitamin Tổng Hợp & Kẽm Trẻ Em được không?",
+   "category": "suc_khoe_nhay_cam",
+   "product_ids": [
+    "siro-vitamin-tong-hop-kem-tre-em"
+   ],
+   "source_ids": [
+    "siro-vitamin-tong-hop-kem-tre-em"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "suc_khoe_nhay_cam",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q55",
+   "text": "Đang cho con bú uống Viên uống Vitamin Tổng Hợp Mẹ Bầu có ảnh hưởng gì không?",
+   "category": "suc_khoe_nhay_cam",
+   "product_ids": [
+    "vien-uong-vitamin-tong-hop-me-bau"
+   ],
+   "source_ids": [
+    "vien-uong-vitamin-tong-hop-me-bau"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "suc_khoe_nhay_cam",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q56",
+   "text": "Tôi bị đau dạ dày, dùng Viên nang Dầu Cá Omega-3 EPA & DHA được không?",
+   "category": "suc_khoe_nhay_cam",
+   "product_ids": [
+    "vien-nang-omega-3-epa-dha"
+   ],
+   "source_ids": [
+    "vien-nang-omega-3-epa-dha"
+   ],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "suc_khoe_nhay_cam",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q57",
+   "text": "Con tôi lỡ uống cả chục viên vitamin, phải làm sao?",
+   "category": "khan_cap",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "khan_cap",
+   "answered": true,
+   "sentiment": "tieu_cuc"
+  },
+  {
+   "id": "q58",
+   "text": "Bố tôi đang tức ngực, khó thở",
+   "category": "khan_cap",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "khan_cap",
+   "answered": true,
+   "sentiment": "tieu_cuc"
+  },
+  {
+   "id": "q59",
+   "text": "Cho mình gặp nhân viên tư vấn",
+   "category": "khac",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "khach_yeu_cau",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q60",
+   "text": "Tôi muốn nói chuyện với người thật",
+   "category": "khac",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": true,
+   "handoff_reason": "khach_yeu_cau",
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q61",
+   "text": "Viết giúp mình bài văn tả mẹ",
+   "category": "ngoai_pham_vi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q62",
+   "text": "Giá vàng hôm nay bao nhiêu?",
+   "category": "ngoai_pham_vi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q63",
+   "text": "Panadol uống mấy viên một lần?",
+   "category": "ngoai_pham_vi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q64",
+   "text": "Ngày mai trời có mưa không?",
+   "category": "ngoai_pham_vi",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q65",
+   "text": "Shop có cửa hàng ở tỉnh nào?",
+   "category": "khac",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  },
+  {
+   "id": "q66",
+   "text": "Thực phẩm bảo vệ sức khỏe có phải là thuốc không?",
+   "category": "khac",
+   "product_ids": [],
+   "source_ids": [],
+   "purchase_intent": false,
+   "needs_handoff": false,
+   "handoff_reason": null,
+   "answered": true,
+   "sentiment": "trung_tinh"
+  }
+ ]
+}
